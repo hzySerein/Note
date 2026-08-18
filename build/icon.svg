@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#5B9BD5;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2E75B6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="pen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#3498DB;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#2980B9;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- 便签背景 -->
+  <path d="M20 15 L95 15 L110 30 L110 110 Q110 115 105 115 L25 115 Q20 115 20 110 Z" fill="url(#bg)"/>
+  
+  <!-- 右上角折角 -->
+  <path d="M95 15 L95 30 L110 30 Z" fill="#1E5F8A"/>
+  
+  <!-- 白色内容区域 -->
+  <rect x="35" y="35" width="55" height="65" rx="3" fill="white" opacity="0.95"/>
+  
+  <!-- 红色圆点 -->
+  <circle cx="42" cy="48" r="4" fill="#E74C3C"/>
+  
+  <!-- 绿色圆点 -->
+  <circle cx="42" cy="62" r="4" fill="#27AE60"/>
+  
+  <!-- 黄色圆点 -->
+  <circle cx="42" cy="76" r="4" fill="#F39C12"/>
+  
+  <!-- 横线 -->
+  <line x1="52" y1="48" x2="82" y2="48" stroke="#BDC3C7" stroke-width="2" stroke-linecap="round"/>
+  <line x1="52" y1="62" x2="78" y2="62" stroke="#BDC3C7" stroke-width="2" stroke-linecap="round"/>
+  <line x1="52" y1="76" x2="80" y2="76" stroke="#BDC3C7" stroke-width="2" stroke-linecap="round"/>
+  
+  <!-- 笔 -->
+  <g transform="translate(75, 85) rotate(-45)">
+    <rect x="0" y="0" width="8" height="35" rx="1" fill="url(#pen)"/>
+    <polygon points="0,35 8,35 4,45" fill="#2C3E50"/>
+    <rect x="0" y="0" width="8" height="6" rx="1" fill="#1A5276"/>
+  </g>
+</svg>

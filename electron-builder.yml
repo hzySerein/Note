@@ -1,0 +1,31 @@
+appId: com.stickynote.app
+productName: 便签
+directories:
+  output: release
+  buildResources: build
+files:
+  - dist
+  - dist-electron
+afterPack: scripts/fix-icons-after-pack.js
+extraResources:
+  - from: build/icon.png
+    to: icon.png
+win:
+  target:
+    - target: nsis
+      arch:
+        - x64
+  icon: build/icon.ico
+  signAndEditExecutable: false
+  executableName: 便签
+nsis:
+  oneClick: false
+  perMachine: true
+  allowToChangeInstallationDirectory: true
+  deleteAppDataOnUninstall: true
+  createDesktopShortcut: true
+  createStartMenuShortcut: true
+  shortcutName: 便签
+  installerIcon: build/icon.ico
+  uninstallerIcon: build/icon.ico
+  installerHeaderIcon: build/icon.ico
